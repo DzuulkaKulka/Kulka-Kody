@@ -1,0 +1,385 @@
+# Kulka-Kody - Konfiguracja GUI
+# Format: MiniMessage
+# Placeholdery: %code%, %status%, %uses%, %max_uses%, %commands_count%,
+#   %ip_limit%, %player_limit%, %unique_players%, %unique_ips%,
+#   %message%, %player_name%, %ip%, %date%, %command%, %page%
+#   %playtime%, %cooldown%, %playtime_seconds% (w edytorze)
+playtime-disabled: "Brak"
+cooldown-disabled: "<gray>Wyłączone"
+
+# Kolory motywu
+colors:
+  primary: "<#AA00FF>"
+  light: "<#E0AAFF>"
+  gray: "<#DDDDDD>"
+  white: "<white>"
+  action-prefix: "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>"
+  danger-prefix: "<red><bold>Shift + Klik <#DDDDDD>» <#FF8888>"
+
+# Materiał szklanych paneli (obramowanie)
+glass:
+  material: PURPLE_STAINED_GLASS_PANE
+  name: " "
+
+# ============================================
+# GŁÓWNY PANEL - Lista kodów
+# ============================================
+main:
+  title: "<black>ᴋᴏᴅʏ"
+  size: 54
+
+  # Kod na liście
+  code-item:
+    material-enabled: LIME_DYE
+    material-disabled: GRAY_DYE
+    name: "<#AA00FF><bold>%code%"
+    lore:
+      - " "
+      - " <#AA00FF>Status:"
+      - "  <#AA00FF>❙ %status%"
+      - " "
+      - " <#AA00FF>Informacje:"
+      - "  <#AA00FF>❙ <white>Użycia: <#E0AAFF>%uses%"
+      - "  <#AA00FF>❙ <white>Komendy: <#E0AAFF>%commands_count%"
+      - "  <#AA00FF>❙ <white>Limit IP: <#E0AAFF>%ip_limit%"
+      - "  <#AA00FF>❙ <white>Wymagany czas gry: <#E0AAFF>%playtime%"
+      - "  <#AA00FF>❙ <white>Odnawianie: <#E0AAFF>%cooldown%"
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Edytuj kod"
+
+  # Nowy kod
+  new-code:
+    slot: 49
+    material: EMERALD
+    name: "<#AA00FF><bold>ɴᴏᴡʏ ᴋᴏᴅ"
+    lore:
+      - " "
+      - " <white>Kliknij tutaj, aby utworzyć"
+      - " <white>nowy kod do wykorzystania!"
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Utwórz kod"
+
+  # Strzałki nawigacji
+  prev-page:
+    slot: 48
+    material: ARROW
+    name: "<#AA00FF><bold>ᴘᴏᴘʀᴢᴇᴅɴɪᴀ ꜱᴛʀᴏɴᴀ"
+    lore:
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Poprzednia strona"
+
+  next-page:
+    slot: 50
+    material: ARROW
+    name: "<#AA00FF><bold>ɴᴀꜱᴛᴇᴘɴᴀ ꜱᴛʀᴏɴᴀ"
+    lore:
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Następna strona"
+
+# ============================================
+# EDYCJA KODU
+# ============================================
+code-edit:
+  title: "<black>ᴇᴅʏᴄᴊᴀ » %code%"
+  size: 36
+
+  # Info (góra)
+  info:
+    slot: 4
+    material: NAME_TAG
+    name: "<#AA00FF><bold>%code%"
+    lore:
+      - " "
+      - " <#AA00FF>Podsumowanie:"
+      - "  <#AA00FF>❙ <white>Użycia: <#E0AAFF>%uses%<#DDDDDD>/<#E0AAFF>%max_uses%"
+      - "  <#AA00FF>❙ <white>Komendy: <#E0AAFF>%commands_count%"
+      - "  <#AA00FF>❙ <white>Status: %status%"
+
+  # Toggle status
+  toggle:
+    slot: 10
+    material-enabled: LIME_DYE
+    material-disabled: RED_DYE
+    name-enabled: "<#AA00FF><bold>ᴡʟᴀᴄᴢᴏɴʏ"
+    name-disabled: "<#AA00FF><bold>ᴡʏʟᴀᴄᴢᴏɴʏ"
+    lore:
+      - " "
+      - " <white>Przełącz status kodu"
+      - " <white>pomiędzy włączonym a wyłączonym."
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Przełącz"
+
+  # Komendy
+  commands:
+    slot: 12
+    material: COMMAND_BLOCK
+    name: "<#AA00FF><bold>ᴋᴏᴍᴇɴᴅʏ"
+    lore:
+      - " "
+      - " <#AA00FF>Aktualnie:"
+      - "  <#AA00FF>❙ <#E0AAFF>%commands_count% <white>komend"
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Zarządzaj komendami"
+
+  # Wymagany czas gry
+  playtime:
+    slot: 13
+    material: CLOCK
+    name: "<#AA00FF><bold>ᴄᴢᴀꜱ ɢʀʏ"
+    lore:
+      - " "
+      - " <#AA00FF>Warunek odbioru:"
+      - "  <#AA00FF>❙ <white>Minimum: <#E0AAFF>%playtime%"
+      - " "
+      - " <white>Przykłady: <#E0AAFF>100s<gray>, <#E0AAFF>10m 10s<gray>, <#E0AAFF>1w 2d"
+      - " "
+      - "<#AA00FF><bold>LPM <#DDDDDD>» <#E0AAFF>Ustaw czas"
+      - "<#AA00FF><bold>PPM <#DDDDDD>» <#E0AAFF>Wyłącz wymóg"
+
+  # Limit IP
+  ip-limit:
+    slot: 14
+    material: COMPASS
+    name: "<#AA00FF><bold>ʟɪᴍɪᴛ ɪᴘ"
+    lore:
+      - " "
+      - " <#AA00FF>Aktualnie:"
+      - "  <#AA00FF>❙ <#E0AAFF>%ip_limit% <white>użyć na IP"
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Zmień limit"
+      - "<#AA00FF><bold>Shift + Klik <#DDDDDD>» <#E0AAFF>Ustaw ∞"
+
+  # Limit użyć
+  max-uses:
+    slot: 16
+    material: REPEATER
+    name: "<#AA00FF><bold>ʟɪᴍɪᴛ ᴜᴢʏᴄ"
+    lore:
+      - " "
+      - " <#AA00FF>Aktualnie:"
+      - "  <#AA00FF>❙ <white>Limit: <#E0AAFF>%max_uses%"
+      - "  <#AA00FF>❙ <white>Użyte: <#E0AAFF>%uses%"
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Zmień limit"
+
+  # Limit gracza
+  player-limit:
+    slot: 19
+    material: PLAYER_HEAD
+    name: "<#AA00FF><bold>ʟɪᴍɪᴛ ɢʀᴀᴄᴢᴀ"
+    lore:
+      - " "
+      - " <#AA00FF>Aktualnie:"
+      - "  <#AA00FF>❙ <#E0AAFF>%player_limit% <white>użyć na gracza"
+      - " <gray>Przy odnawianiu obowiązuje jeden"
+      - " <gray>odbiór na okres. Zero blokuje odbiór."
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Zmień limit"
+
+  # Wiadomość
+  message:
+    slot: 21
+    material: PAPER
+    name: "<#AA00FF><bold>ᴡɪᴀᴅᴏᴍᴏꜱᴄ"
+    lore:
+      - " "
+      - " <#AA00FF>Obecna:"
+      - "  <#AA00FF>❙ <#DDDDDD>%message%"
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Zmień wiadomość"
+
+  # Ponowny odbiór
+  cooldown:
+    slot: 22
+    material: ENDER_PEARL
+    name: "<#AA00FF><bold>ᴏᴅɴᴀᴡɪᴀɴɪᴇ ᴋᴏᴅᴜ"
+    lore:
+      - " "
+      - " <#AA00FF>Ponowny odbiór:"
+      - "  <#AA00FF>❙ <white>Odstęp: <#E0AAFF>%cooldown%"
+      - " "
+      - " <white>Każdy gracz ma własny licznik."
+      - " <white>Czas płynie też poza serwerem."
+      - " <gray>Po włączeniu: jeden odbiór na gracza"
+      - " <gray>w tym czasie. Limit IP też się odnawia."
+      - " "
+      - "<#AA00FF><bold>LPM <#DDDDDD>» <#E0AAFF>Ustaw czas"
+      - "<#AA00FF><bold>PPM <#DDDDDD>» <#E0AAFF>Wyłącz odnawianie"
+
+  # Statystyki
+  stats:
+    slot: 23
+    material: BOOK
+    name: "<#AA00FF><bold>ꜱᴛᴀᴛʏꜱᴛʏᴋɪ"
+    lore:
+      - " "
+      - " <#AA00FF>Podsumowanie:"
+      - "  <#AA00FF>❙ <white>Użycia: <#E0AAFF>%uses%"
+      - "  <#AA00FF>❙ <white>Gracze: <#E0AAFF>%unique_players%"
+      - "  <#AA00FF>❙ <white>Unikalne IP: <#E0AAFF>%unique_ips%"
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Zobacz szczegóły"
+
+  # Kopiuj kod
+  copy:
+    slot: 25
+    material: EMERALD
+    name: "<#AA00FF><bold>ᴋᴏᴘɪᴜᴊ ᴋᴏᴅ"
+    lore:
+      - " "
+      - " <white>Tworzy kopię tego kodu"
+      - " <white>z nową nazwą."
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Kopiuj"
+
+  # Wróć
+  back:
+    slot: 27
+    material: ARROW
+    name: "<#AA00FF><bold>ᴡʀᴏᴄ"
+    lore:
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Wróć do listy"
+
+  # Reset użyć
+  reset:
+    slot: 31
+    material: MILK_BUCKET
+    name: "<gold><bold>ʀᴇꜱᴇᴛᴜᴊ ᴜᴢʏᴄɪᴀ"
+    lore:
+      - " "
+      - " <white>Wyczyści wszystkie dane"
+      - " <white>użycia tego kodu."
+      - " "
+      - "<red><bold>Shift + Klik <#DDDDDD>» <#FF8888>Potwierdź reset"
+
+  # Usuń kod
+  delete:
+    slot: 35
+    material: BARRIER
+    name: "<red><bold>ᴜꜱᴜɴ ᴋᴏᴅ"
+    lore:
+      - " "
+      - " <red>Uwaga! Ta operacja jest"
+      - " <red>nieodwracalna!"
+      - " "
+      - "<red><bold>Shift + Klik <#DDDDDD>» <#FF8888>Potwierdź usunięcie"
+
+# ============================================
+# KOMENDY KODU
+# ============================================
+commands:
+  title: "<black>ᴋᴏᴍᴇɴᴅʏ » %code%"
+  size: 54
+
+  # Komenda na liście
+  command-item:
+    material: PAPER
+    name: "<#AA00FF>/%command%"
+    lore:
+      - " "
+      - " <#AA00FF>Komenda:"
+      - "  <#AA00FF>❙ <white>%command%"
+      - " "
+      - "<red><bold>Kliknij <#DDDDDD>» <#FF8888>Usuń komendę"
+
+  # Dodaj komendę
+  add-command:
+    slot: 49
+    material: EMERALD
+    name: "<#AA00FF><bold>ᴅᴏᴅᴀᴊ ᴋᴏᴍᴇɴᴅᴇ"
+    lore:
+      - " "
+      - " <white>Dodaj nową komendę do kodu."
+      - " <white>Bez <#E0AAFF>/<white>, użyj <#E0AAFF>%player%<white> jako placeholder."
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Dodaj"
+
+  # Wróć
+  back:
+    slot: 45
+    material: ARROW
+    name: "<#AA00FF><bold>ᴡʀᴏᴄ"
+    lore:
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Wróć do edycji"
+
+  prev-page:
+    slot: 48
+    material: ARROW
+    name: "<#AA00FF><bold>ᴘᴏᴘʀᴢᴇᴅɴɪᴀ ꜱᴛʀᴏɴᴀ"
+    lore:
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Poprzednia strona"
+
+  next-page:
+    slot: 50
+    material: ARROW
+    name: "<#AA00FF><bold>ɴᴀꜱᴛᴇᴘɴᴀ ꜱᴛʀᴏɴᴀ"
+    lore:
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Następna strona"
+
+# ============================================
+# STATYSTYKI
+# ============================================
+stats:
+  title: "<black>ꜱᴛᴀᴛʏꜱᴛʏᴋɪ » %code%"
+  size: 54
+
+  # Podsumowanie
+  summary:
+    slot: 4
+    material: BOOK
+    name: "<#AA00FF><bold>ᴘᴏᴅꜱᴜᴍᴏᴡᴀɴɪᴇ"
+    lore:
+      - " "
+      - " <#AA00FF>Statystyki kodu:"
+      - "  <#AA00FF>❙ <white>Użycia: <#E0AAFF>%uses%"
+      - "  <#AA00FF>❙ <white>Unikalni gracze: <#E0AAFF>%unique_players%"
+      - "  <#AA00FF>❙ <white>Unikalne IP: <#E0AAFF>%unique_ips%"
+
+  # Wpis gracza
+  player-entry:
+    material: PLAYER_HEAD
+    name: "<white>%player_name%"
+    lore:
+      - " "
+      - " <#AA00FF>Informacje:"
+      - "  <#AA00FF>❙ <white>IP: <#E0AAFF>%ip%"
+      - "  <#AA00FF>❙ <white>Data: <#E0AAFF>%date%"
+
+  back:
+    slot: 45
+    material: ARROW
+    name: "<#AA00FF><bold>ᴡʀᴏᴄ"
+    lore:
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Wróć do edycji"
+
+  prev-page:
+    slot: 48
+    material: ARROW
+    name: "<#AA00FF><bold>ᴘᴏᴘʀᴢᴇᴅɴɪᴀ ꜱᴛʀᴏɴᴀ"
+    lore:
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Poprzednia strona"
+
+  next-page:
+    slot: 50
+    material: ARROW
+    name: "<#AA00FF><bold>ɴᴀꜱᴛᴇᴘɴᴀ ꜱᴛʀᴏɴᴀ"
+    lore:
+      - " "
+      - "<#AA00FF><bold>Kliknij <#DDDDDD>» <#E0AAFF>Następna strona"
+
+# Status teksty
+status:
+  enabled: "<green>Włączony"
+  disabled: "<red>Wyłączony"
+
+# Symbol nieskończoności
+infinity: "∞"
+
+# Maksymalna długość tekstu w lore (obcięcie z "...")
+max-lore-length: 35

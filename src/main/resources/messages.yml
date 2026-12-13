@@ -1,0 +1,46 @@
+# Kulka-Kody - Wiadomości
+# Obsługiwane placeholdery: %code%, %player%
+# Format: MiniMessage (https://docs.advntr.dev/minimessage/format.html)
+
+prefix: "<gradient:#ff6b6b:#feca57><bold>ᴋᴏᴅʏ</bold></gradient> <dark_gray>» "
+
+# Komendy
+code-not-found: "<red>Ten kod nie istnieje!"
+code-already-used: "<red>Już użyłeś tego kodu!"
+code-disabled: "<red>Ten kod jest wyłączony!"
+code-ip-limit: "<red>Osiągnięto limit użyć z tego IP!"
+code-cooldown: "<gray>Kod <white>%code% <gray>możesz ponownie odebrać za <#E0AAFF>%remaining%<gray>."
+usage-error: "<red>Nie udało się potwierdzić odbioru kodu. Spróbuj ponownie później."
+playtime-required: "<gray>Wymagany czas gry: <#E0AAFF>%required%<gray>. Twój czas: <white>%played%<gray>. Brakuje Ci <#E0AAFF>%remaining%<gray>."
+code-max-uses: "<red>Ten kod osiągnął maksymalną liczbę użyć!"
+code-exists: "<red>Kod <bold>%code%</bold> już istnieje!"
+no-permission: "<red>Brak uprawnień!"
+usage: "<gray>Użyj: <white>/kod <kod>"
+only-players: "<red>Tylko gracze mogą używać tej komendy."
+
+# Akcje GUI (bez prefixu)
+code-created: "<green>Utworzono kod: <white>%code%"
+code-deleted: "<red>Usunięto kod: <white>%code%"
+code-copied: "<green>Skopiowano jako: <white>%code%"
+code-copy-exists: "<red>Kod o tej nazwie już istnieje!"
+code-usage-reset: "<gold>Zresetowano użycia: <white>%code%"
+command-added: "<green>Dodano: <white>%command%"
+command-removed: "<red>Usunięto: <white>%command%"
+invalid-number: "<red>Nieprawidłowa liczba!"
+invalid-playtime: "<red>Nieprawidłowy czas. <gray>Wpisz np. <white>100s<gray>, <white>10m 10s <gray>lub <white>1w 2d 3h<gray>."
+cancelled: "<red>Anulowano."
+current-message: "<gray>Obecna wiadomość:"
+
+# Prompty czatowe (input z chatu)
+input:
+  code-create: "Wpisz nazwę nowego kodu:"
+  ip-limit: "Wpisz limit IP <white>(-1 = bez limitu)<gray>:"
+  cooldown: "Po jakim czasie gracz może ponownie odebrać kod? Wpisz np. <white>12h<gray>, <white>1d 6h <gray>lub <white>0<gray>, aby wyłączyć odnawianie."
+  playtime: "Wpisz wymagany czas gry, np. <white>100s<gray>, <white>10m 10s <gray>lub <white>1w 2d 3h<gray>. Wpisz <white>0<gray>, aby wyłączyć wymóg."
+  max-uses: "Wpisz maks. użyć <white>(-1 = bez limitu)<gray>:"
+  max-player-uses: "Wpisz maks. użyć na gracza <white>(-1 = bez limitu)<gray>:"
+  message: "Wpisz nową wiadomość <white>(MiniMessage)<gray>:"
+  copy-name: "Wpisz nazwę kopii:"
+  add-command: "Wpisz komendę <white>(bez /, %player% = gracz)<gray>:"
+  cancel-hint: "<dark_gray>Wpisz <white>anuluj<dark_gray>, aby anulować"
+  cancel-word: "anuluj"

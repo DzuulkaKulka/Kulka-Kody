@@ -1,0 +1,24 @@
+name: Kulka-Kody
+version: '$version'
+
+main: xyz.kulka.KulkaKody
+api-version: '1.21.11'
+load: STARTUP
+
+dependencies:
+  server:
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+      join-classpath: true
+
+authors: [ Kulka ]
+website: dzulek.xyz
+
+permissions:
+  kulkakody.use:
+    description: Pozwala na używanie komendy /kod
+    default: true
+  kulkakody.admin:
+    description: Pozwala na używanie panelu admina /akod
+    default: op

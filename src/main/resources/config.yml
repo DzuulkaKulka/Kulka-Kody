@@ -1,0 +1,21 @@
+# Kulka-Kody - Konfiguracja główna
+
+# Wymagany czas gry ustawiasz osobno dla każdego kodu w /akod (zegar).
+# Plugin zapisuje czas w codes.yml w sekcji danego kodu. 0 oznacza brak wymogu.
+# Aby korzystać z %statistic_time_played%, zainstaluj PlaceholderAPI
+# i wykonaj w grze kolejno obie komendy:
+# /papi ecloud download Statistic
+# /papi reload
+# Bez tego rozszerzenia plugin pobiera czas gry bezpośrednio z Paper.
+
+# Domyślne wartości dla nowych kodów
+defaults:
+  max-uses: -1
+  max-player-uses: 1
+  max-ip-uses: 1
+  cooldown-seconds: 0 # 0 wyłącza odnawianie, 43200 = 12 godzin
+  enabled: true
+  message: "<green>Pomyślnie użyto kodu <bold>%code%</bold><green>!"
+
+# Format daty w statystykach
+date-format: "dd.MM.yyyy HH:mm"
