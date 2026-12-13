@@ -3,6 +3,11 @@ plugins {
     alias(libs.plugins.run.paper)
 }
 
+version = providers.fileContents(layout.projectDirectory.file("version.txt")).asText.get().trim()
+require(version.toString().matches(Regex("""[0-9]{1,9}\.[0-9]{1,9}\.[0-9]{1,9}"""))) {
+    "Expected X.Y.Z in version.txt"
+}
+
 repositories {
     maven("https://repo.extendedclip.com/releases/") {
         content { includeGroup("me.clip") }

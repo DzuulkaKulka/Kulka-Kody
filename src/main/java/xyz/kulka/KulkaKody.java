@@ -8,6 +8,7 @@ import xyz.kulka.config.ConfigManager;
 import xyz.kulka.database.DatabaseManager;
 import xyz.kulka.gui.GuiListener;
 import xyz.kulka.gui.GuiManager;
+import xyz.kulka.update.UpdateChecker;
 import xyz.kulka.util.Msg;
 
 import java.sql.SQLException;
@@ -43,6 +44,10 @@ public final class KulkaKody extends JavaPlugin {
 
         getServer().getCommandMap().register("kulkakody", new KodCommand(codeManager, database));
         getServer().getCommandMap().register("kulkakody", new AkodCommand(guiManager));
+
+        if (getConfig().getBoolean("check-for-updates", true)) {
+            new UpdateChecker(this).start();
+        }
 
         getLogger().info("Kulka-Kody włączony!");
     }

@@ -47,6 +47,10 @@ Wpisz `/akod`, utwórz kod `START` i dodaj komendę `give %player% diamond 1` be
 
 Przy włączonym odnawianiu gracz może odebrać kod raz na ustalony okres. Limit IP obowiązuje w tym samym przedziale czasu. Limit globalny nadal obejmuje wszystkie odbiory.
 
+### Powiadomienia o aktualizacjach
+
+Plugin sprawdza publiczny plik [version.txt](version.txt) na GitHubie przy starcie i co 6 godzin. O nowej wersji dowiedzą się na czacie gracze z uprawnieniem `kulkakody.admin`, także gdy dołączą później. Aby wyłączyć sprawdzanie, ustaw `check-for-updates: false` w `config.yml`. Aktualizacje instalujesz ręcznie.
+
 ### Jak zbudować plugin
 
 Zainstaluj JDK 25 i otwórz terminal w głównym folderze projektu. Repozytorium zawiera Gradle Wrapper.
@@ -104,6 +108,10 @@ Run `/akod`, create a code called `START` and add `give %player% diamond 1` with
 * Right-click either icon or enter `0` to turn that option off.
 
 With a cooldown enabled, each player can claim the code once per interval. The IP limit applies over the same rolling interval. The global limit still counts all claims.
+
+### Update notifications
+
+The plugin checks the public [version.txt](version.txt) on GitHub at startup and every six hours. Players with `kulkakody.admin` receive a chat message when a new version is detected or when they join later. Set `check-for-updates: false` in `config.yml` to disable checks. Updates are installed manually.
 
 ### Building from source
 

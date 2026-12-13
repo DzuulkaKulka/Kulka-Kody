@@ -1,5 +1,9 @@
 # Kulka-Kody - Konfiguracja główna
 
+# Sprawdzaj version.txt na GitHubie przy starcie i co 6 godzin.
+# Wiadomości na czacie widzą tylko gracze z uprawnieniem kulkakody.admin.
+check-for-updates: true
+
 # Wymagany czas gry ustawiasz osobno dla każdego kodu w /akod (zegar).
 # Plugin zapisuje czas w codes.yml w sekcji danego kodu. 0 oznacza brak wymogu.
 # Aby korzystać z %statistic_time_played%, zainstaluj PlaceholderAPI

@@ -4,6 +4,8 @@
 
 prefix: "<gradient:#ff6b6b:#feca57><bold>ᴋᴏᴅʏ</bold></gradient> <dark_gray>» "
 
+update-available: "<gray>Dostępna jest nowa wersja <white>Kulka-Kody<gray>! <gray>%current% → <green>%latest% <click:open_url:'https://github.com/DzuulkaKulka/Kulka-Kody'><#E0AAFF><underlined>Otwórz GitHub</underlined></click>"
+
 # Komendy
 code-not-found: "<red>Ten kod nie istnieje!"
 code-already-used: "<red>Już użyłeś tego kodu!"
